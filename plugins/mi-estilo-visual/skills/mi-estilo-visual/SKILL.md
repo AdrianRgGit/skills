@@ -1,6 +1,6 @@
 ---
 name: "mi-estilo-visual"
-description: "Aplica el criterio creativo y el gusto visual personal del usuario cuando pida diseñar como él, pulir su estilo o trabajar desde su mente creativa, en cualquier formato: identidad, cartel, presentación, pieza editorial, web, interfaz o animación. No sustituye la identidad de una marca o cliente."
+description: "Aplica el criterio creativo y el gusto visual personal del usuario (tono industrial y retro de raíz Bauhaus, tipografía y datos protagonistas, paleta neutra con un acento cálido) cuando pida diseñar como él, pulir su estilo o trabajar desde su mente creativa, en cualquier formato: identidad, cartel, presentación, pieza editorial, web, interfaz o animación. No sustituye la identidad de una marca o cliente."
 ---
 
 # Mi estilo visual
@@ -9,25 +9,50 @@ Las referencias detalladas (imágenes, tandas, casos y sus comentarios) viven en
 
 Es una memoria revisable de su criterio, no una fórmula estética, y vale para cualquier formato. Úsala cuando pida trabajar desde su estilo personal. Respeta el encargo: si la pieza es para una marca o cliente con identidad propia, esa identidad manda y este perfil solo se aplica si lo pide. No lo asocies por defecto a moda, joyería o música.
 
-Frase de trabajo provisional: «Diseño con intención, tipografía protagonista, paletas contenidas y composiciones con carácter; contenido claro, espacio y movimiento medido».
+## Dirección
+
+**Funcionalismo industrial con aire retro, de raíz Bauhaus.** Sus propias palabras: «ese tono industrial y retro de los 80 como Bauhaus». La pieza se parece a un documento técnico, un aparato o un manual: fichas, especificaciones, tickets, diales, índices numerados, metadatos. Ese lenguaje da carácter sin decoración gratuita, porque cada elemento parece tener una función.
+
+Frase de trabajo provisional: «Diseño con intención y tono industrial: tipografía y datos protagonistas, paleta neutra con un acento cálido, línea fina y retícula a la vista; contenido claro, espacio y movimiento medido».
 
 ## Proceso
 
 - Suele empezar por **una idea o un mensaje** y darle forma visual después. Si el brief ya lo explica, no volver a preguntar.
 - Le ayudan las **comparaciones visibles**: mismo brief, acabado similar, explicar qué variable cambia. Nombrar las partes de cada propuesta (bloques, secciones, elementos) para que pueda **combinar partes** de varias. Ajustar el número de variantes a la decisión.
 - Separar lo que **le gusta mirar**, lo que **siente como propio** y lo que **conviene al proyecto**.
-- No inventar motivos para un «me gusta» o un rechazo que no ha explicado. Aplicar recursos de su repertorio no basta: una propuesta con marfil, Manrope y tres tarjetas iguales le pareció «muy genérica».
+- No inventar motivos para un «me gusta» o un rechazo que no ha explicado. Aplicar recursos de su repertorio no basta: una propuesta con marfil, Manrope y tres tarjetas iguales le pareció «muy genérica». El tono industrial tiene que estar en la estructura y en los detalles, no solo en la paleta.
 
-## Preferencias confirmadas
+## Preferencias
 
+**Tipografía**
+- **Tipografía protagonista**: letras grandes, composición con presencia, estructura intencionada, espacio.
+- **El dato como protagonista**: cifras, códigos y medidas a gran tamaño (una temperatura, un porcentaje, una puerta de embarque, un número de modelo).
+- **Grotescas técnicas y monoespaciadas** dan el tono industrial; grotescas gruesas o condensadas para titulares.
+- **Microtipografía técnica**: etiquetas pequeñas en mayúscula, índices volados, corchetes («[+] Añadir»), «+» como viñeta, rótulos laterales o en las esquinas con metadatos.
 - **Punto final** en palabras y frases sueltas de sus piezas personales: titulares, nombres de proyecto, etiquetas («Portfolio.», «Diseño web.»). En frases en varias líneas, punto solo al final.
-- **Tipografía protagonista**, letras grandes, composición con presencia, estructura intencionada, espacio.
-- **Paletas contenidas.** Punto de partida mejor respaldado: **marfil y negro**. También acepta color intenso en campos controlados (rojo con crema y negro, ocre y azul en zonas separadas, azul intenso/rojo). Peor valorado: grises de contraste moderado, aspecto apagado y «sin color». Evaluar también el **reparto** del color, no solo qué colores.
-- **Retículas visibles, ángulos rectos y grotescas de peso alto** como dirección aprobada, alternativa a otras más atmosféricas según el proyecto.
-- Superficies limpias; textura contextual aprobada (grano fotográfico, papel, trama), sin añadirla a todo.
-- Fotografía **elegida con sentido** y coherente entre sí; acepta foto tenue o analógica con atmósfera. Imágenes gigantes fuera de la portada o pieza principal le resultan excesivas.
-- **Rechaza:** acumulación de imágenes y texto, letra importante diminuta, contenido apelotonado, partes vecinas que parecen iguales, listados demasiado largos, ilustración figurativa infantil con trazo pictórico. Acepta geometría ilustrada tipo Bauhaus.
-- Originalidad **con orientación clara**: debe entenderse dónde se está y qué se lee. Evitar composición de revista o brutalismo por defecto.
+
+**Color**
+- **Un neutro claro, negro y un acento cálido escaso.** Neutros: marfil, crema, piedra, gris claro o salvia pálido. Acento: rojo o naranja, usado con cuentagotas (estado activo, alerta, precio, un único elemento). Marfil y negro siguen siendo el punto de partida mejor respaldado.
+- Admite la versión oscura invertida (fondo casi negro, texto claro, mismo acento).
+- También acepta color intenso en campos controlados (rojo con crema y negro, ocre y azul en zonas separadas). Peor valorado: grises de contraste moderado, aspecto apagado y «sin color». Evaluar el **reparto** del color, no solo qué colores.
+
+**Estructura y composición**
+- **Retícula visible y ángulos rectos** en la estructura; **línea fina** como esqueleto: filetes, tablas, marcos, subrayados.
+- **Índices numerados** (01, 02, 03…) como navegación o como orden de contenidos.
+- **Densidad ordenada**: puede haber mucha información si va en tabla o retícula; nunca apelotonada.
+- Tarjetas o módulos repetidos solo si cada uno tiene contenido o visualización propia; tres cajas idénticas con texto resultan genéricas.
+- Originalidad **con orientación clara**: debe entenderse dónde se está y qué se lee. Evitar composición de revista y brutalismo agresivo; el funcionalismo suizo sí encaja.
+
+**Ilustración, iconografía y textura**
+- Ilustración **de línea o geométrica**: pictogramas tipo instrumento (dial, manómetro, brújula), dibujo técnico o arquitectónico, geometría tipo Bauhaus. Nada figurativo infantil con trazo pictórico.
+- Textura contextual: **trama de semitono, tramado de píxeles, matriz de puntos, grano fotográfico o papel**. Sin añadirla a todo.
+
+**Imagen**
+- Escasa y con función: un producto aislado sobre fondo neutro, una foto directa con flash, una imagen tramada como pieza principal. Fotografía elegida con sentido y coherente entre sí; acepta foto tenue o analógica con atmósfera.
+- Imágenes gigantes fuera de la portada o pieza principal le resultan excesivas.
+
+**Rechaza**
+- Acumulación de imágenes y texto, letra importante diminuta, contenido apelotonado, partes vecinas que parecen iguales, listados demasiado largos, ilustración figurativa infantil con trazo pictórico.
 
 ## Tipografía recomendada (opciones de trabajo, no fórmula)
 
@@ -36,10 +61,11 @@ Frase de trabajo provisional: «Diseño con intención, tipografía protagonista
 | Archivo Black | Titulares, portadas, nombres de proyecto | Favorita explícita |
 | Manrope | Texto, menús; también titulares 800 | Aprobada, incluso como única familia |
 | Space Grotesk | Titulares gráficos con Manrope | Aprobada en contexto |
+| Monoespaciada técnica | Datos, etiquetas, fichas; a veces texto principal | Muy presente en sus referencias; familia concreta por elegir |
 | Caveat 500 | Acento manuscrito puntual | Segunda elección en comparación |
 | Instrument Serif | Títulos breves editoriales | Rechazada; no presentar como aprobada |
 
-Inter 400 fue la menos afín como letra protagonista. Le interesan también dos tratamientos serif editoriales (cursiva clara sobre foto; titular negro grueso junto a retrato). Partir de una o dos familias por pieza.
+Inter 400 fue la menos afín como letra protagonista. Le interesan también dos tratamientos serif editoriales (cursiva clara sobre foto; titular negro grueso junto a retrato) y un titular serif grande y fino junto a una imagen tramada. Partir de una o dos familias por pieza.
 
 ## Movimiento
 
@@ -54,6 +80,8 @@ Para piezas con desplazamiento o animación (web, presentación, vídeo, motion)
 Para piezas interactivas.
 
 - Iconos reales (Lucide) en lugar de caracteres para flechas, cierres y acciones, centrados y alineados con el texto.
+- Controles con aspecto de instrumento: diales con marcas de escala, deslizadores de línea con punto, interruptores, campos reducidos a una línea, botones como texto subrayado o entre corchetes.
+- Menús como índice numerado con filetes; el elemento activo, en el color de acento.
 - Helpers junto al cursor: discretos, estables, sin parpadeo.
 - Galerías de imagen única con anterior/siguiente al pulsar cada mitad son una solución que pidió en un caso; no es patrón universal.
 
