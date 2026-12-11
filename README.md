@@ -9,6 +9,7 @@ Marketplace de plugins con mis skills personales para Claude Code y Cowork. Cada
 | `mi-estilo-visual` | Mi criterio creativo y gusto visual | `/mi-estilo-visual:mi-estilo-visual` |
 | `convenciones-web` | Convenciones de código para Next.js, Astro y React | `/convenciones-web:convenciones-web` |
 | `documentacion-proyecto` | Documentación mínima y al día, con hook de aviso | `/documentacion-proyecto:documentacion-proyecto` |
+| `iniciar-proyecto` | Arranque de proyectos con el SDLC nativo de IA (intent → spec → plan → PR) | `/iniciar-proyecto:iniciar-proyecto` |
 
 Claude las activa solas cuando tocan; el nombre completo solo hace falta para llamarlas a mano.
 
