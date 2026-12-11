@@ -5,7 +5,7 @@ description: "Aplica el criterio creativo y el gusto visual personal del usuario
 
 # Mi estilo visual
 
-Copia condensada de la skill de Codex `C:\Users\adrian.ramirez\.codex\skills\mi-estilo-visual\` (SKILL.md + `references/perfil.md`). Allí siguen las referencias detalladas (tandas de imágenes, ejercicios, caso Chongqing) y las imágenes originales; consúltalas si el ordenador está enlazado y la decisión lo requiere.
+Las referencias detalladas (imágenes, tandas, casos y sus comentarios) viven en `references/`; `references/indice.md` dice qué hay y cuándo leer cada cosa. Consúltalas solo cuando la decisión lo requiera.
 
 Es una memoria revisable de su criterio, no una fórmula estética. Úsala cuando pida trabajar desde su estilo personal. Respeta el encargo y las identidades de marca: no adaptes Neural, Kids, Intensive o Mentalia a este perfil salvo petición explícita. No lo asocies por defecto a moda, joyería o música.
 
@@ -61,5 +61,5 @@ Cynx (interfaz discreta, imagen protagonista), BLÆD Agency (escala tipográfica
 
 - Parte de la intención del encargo y elige solo los rasgos que la sirven; no apliques todo a cada pieza.
 - Al proponer, conecta decisiones con este perfil y marca lo que es exploración nueva.
-- Cuando aporte nuevas referencias o reacciones, registra su comentario fiel, lo observado y los límites de la conclusión. Para conservarlo, propón actualizar esta skill (y, si quiere, el maestro de Codex).
+- Cuando aporte nuevas referencias o reacciones, registra su comentario fiel, lo observado y los límites de la conclusión. Para conservarlo, propón guardarlo en `references/` (y su entrada en `references/indice.md`) del repo `AdrianRgGit/skills`, y llevar a este archivo solo las conclusiones confirmadas.
 - Para ejecución especializada combina con `frontend-design` u otras skills de diseño; no sustituyen este criterio ni la identidad del encargo.
