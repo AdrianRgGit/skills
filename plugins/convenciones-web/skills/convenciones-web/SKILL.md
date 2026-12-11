@@ -1,6 +1,6 @@
 ---
 name: "convenciones-web"
-description: "Convenciones de código del usuario para proyectos Next.js, Astro o React: estructura de carpetas, nomenclatura, Tailwind, formularios (React Hook Form + Zod), SEO, accesibilidad, tooling y AGENTS.md. Úsala siempre que se cree, modifique o revise código de una web o app en Next.js, Astro o React, aunque la tarea sea pequeña o no mencione convenciones: crear un componente, una página o un formulario, añadir una ruta, maquetar con Tailwind, tocar metadatos, sitemap o robots, configurar ESLint o Prettier, montar un proyecto nuevo o revisar una PR web. Cubre estructura y código; la identidad visual de cada marca (colores, tipografías, tono) la aportan sus propias skills, que se usan junto a esta."
+description: "Convenciones de código del usuario para proyectos Next.js, Astro o React: estructura de carpetas, nomenclatura, Tailwind, formularios (React Hook Form + Zod), SEO, accesibilidad, tooling y AGENTS.md. Úsala siempre que se cree, modifique o revise código de una web o app en Next.js, Astro o React, aunque la tarea sea pequeña o no mencione convenciones: crear un componente, una página o un formulario, añadir una ruta, maquetar con Tailwind, tocar metadatos, sitemap o robots, configurar ESLint o Prettier, montar un proyecto nuevo o revisar una PR web. Cubre estructura y código; la identidad visual (colores, tipografías, tono) la aporta `mi-estilo-visual` o la guía de diseño del proyecto, que se usan junto a esta."
 ---
 
 # Convenciones web (Next.js · Astro · React)
@@ -158,7 +158,7 @@ src/
 | Tipos e interfaces | PascalCase | `AgentSummary`, `AgentCardProps` |
 | Variables, funciones, props | camelCase | `selectedAgent`, `onSelect` |
 | Constantes fijas | UPPER_SNAKE_CASE | `MAX_VISIBLE_AGENTS`, `SITE_URL` |
-| Recursos públicos | kebab-case | `agent-idle.webp`, `svgs/logo-neural.svg` |
+| Recursos públicos | kebab-case | `agent-idle.webp`, `svgs/logo-principal.svg` |
 | Segmentos de URL | kebab-case | `update-password/` |
 | Server actions (Next) | `<dominio>Actions.ts` | `outcomeActions.ts` |
 | Scripts y tests | camelCase + `.mjs` / `.test.mjs` | `generateOfficeArt.mjs`, `usage.test.mjs` |
@@ -190,7 +190,7 @@ src/
 
 **Iconos y SVG**
 - Iconos genéricos: `lucide-react` (import individual: `import { Check } from "lucide-react"`), con tamaño y color mediante clases (`size-5 text-ink`).
-- SVG propios (logos, ilustraciones): en `public/svgs/` con nombre kebab-case (`logo-neural.svg`) y servidos con `<img>` / `next/image`. Solo si necesita heredar color (`currentColor`) o animarse, convertirlo en componente en `src/assets/` (`NeuralLogo.tsx`).
+- SVG propios (logos, ilustraciones): en `public/svgs/` con nombre kebab-case (`logo-principal.svg`) y servidos con `<img>` / `next/image`. Solo si necesita heredar color (`currentColor`) o animarse, convertirlo en componente en `src/assets/` (`MainLogo.tsx`).
 - Iconos decorativos con `aria-hidden="true"`; los que transmiten significado, con `aria-label` o texto oculto.
 
 **Fuentes**
@@ -238,7 +238,7 @@ Todo lo relativo a documentación (qué va en cada documento, plantilla de AGENT
 - En la sección **Convenciones** del AGENTS.md: «Sigue la skill `convenciones-web`» y, debajo, solo las excepciones del proyecto (p. ej. «usa CSS Modules», «tests con Vitest»).
 - En monorepos, `frontend/AGENTS.md` solo si el frontend tiene reglas propias.
 - Sección **Git** del AGENTS.md (adaptar nombres de ramas y despliegues al proyecto):
-  - Cada tarea va en una rama nueva creada desde `origin/dev` actualizado, con nombre descriptivo (`002-incidencias-recepcion`, `docs-…`).
+  - Cada tarea va en una rama nueva creada desde `origin/dev` actualizado, con nombre descriptivo (`002-formulario-contacto`, `docs-…`).
   - Commit y push solo en esa rama. Nunca directamente a `dev` ni a `main`, nunca con `--force` y nunca tags (si un tag despliega, decirlo).
   - El PR contra `dev` lo abre el usuario y la fusión la decide él; el agente le da el enlace.
   - Tras la fusión, la rama se borra solo si el usuario lo pide.
