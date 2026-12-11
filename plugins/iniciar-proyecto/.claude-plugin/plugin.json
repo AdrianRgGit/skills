@@ -1,0 +1,6 @@
+{
+  "name": "iniciar-proyecto",
+  "version": "1.0.0",
+  "description": "Arranque de proyectos con el SDLC nativo de IA: intent, spec, plan y PR por fases",
+  "author": { "name": "Adrián" }
+}
