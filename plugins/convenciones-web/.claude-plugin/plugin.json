@@ -1,0 +1,6 @@
+{
+  "name": "convenciones-web",
+  "version": "1.0.0",
+  "description": "Convenciones de código para proyectos Next.js, Astro y React",
+  "author": { "name": "Adrián" }
+}

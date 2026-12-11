@@ -1,12 +1,22 @@
 {
   "name": "mis-skills",
   "owner": { "name": "Adrián" },
-  "metadata": { "description": "Skills personales para Claude Code y Cowork" },
+  "metadata": { "description": "Skills personales para Claude Code y Cowork, cada una instalable por separado" },
   "plugins": [
     {
-      "name": "mis-skills",
-      "source": "./plugins/mis-skills",
-      "description": "Mis skills: estilo visual, convenciones web y documentación de proyecto"
+      "name": "mi-estilo-visual",
+      "source": "./plugins/mi-estilo-visual",
+      "description": "Mi criterio creativo y gusto visual personal"
+    },
+    {
+      "name": "convenciones-web",
+      "source": "./plugins/convenciones-web",
+      "description": "Convenciones de código para proyectos Next.js, Astro y React"
+    },
+    {
+      "name": "documentacion-proyecto",
+      "source": "./plugins/documentacion-proyecto",
+      "description": "Documentación de proyecto mínima y al día, con hook que avisa si un cambio no la actualiza"
     }
   ]
 }
