@@ -17,6 +17,11 @@
       "name": "documentacion-proyecto",
       "source": "./plugins/documentacion-proyecto",
       "description": "Documentación de proyecto mínima y al día, con hook que avisa si un cambio no la actualiza"
+    },
+    {
+      "name": "iniciar-proyecto",
+      "source": "./plugins/iniciar-proyecto",
+      "description": "Arranque de proyectos con el SDLC nativo de IA: intent, spec, plan y PR por fases"
     }
   ]
 }
