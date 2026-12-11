@@ -15,8 +15,8 @@ Claude las activa solas cuando tocan; el nombre completo solo hace falta para ll
 ## Instalar
 
 1. Añade el marketplace (una vez):
-   - **Claude Code:** `/plugin marketplace add <usuario>/mis-skills`. Activa la actualización automática en `/plugin` → Marketplaces.
-   - **Cowork:** Personalizar → Plugins → Añadir marketplace → `<usuario>/mis-skills`, con «Sincronizar automáticamente».
+   - **Claude Code:** `/plugin marketplace add AdrianRgGit/mis-skills`. Activa la actualización automática en `/plugin` → Marketplaces.
+   - **Cowork:** Personalizar → Plugins → Añadir marketplace → `AdrianRgGit/mis-skills`, con «Sincronizar automáticamente».
 2. Instala solo los plugins que quieras:
    - **Claude Code:** `/plugin install <plugin>@mis-skills`, por ejemplo `/plugin install mi-estilo-visual@mis-skills`.
    - **Cowork:** elige el plugin en la lista del marketplace.
