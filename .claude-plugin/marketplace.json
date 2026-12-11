@@ -1,0 +1,12 @@
+{
+  "name": "mis-skills",
+  "owner": { "name": "Adrián" },
+  "metadata": { "description": "Skills personales para Claude Code y Cowork" },
+  "plugins": [
+    {
+      "name": "mis-skills",
+      "source": "./plugins/mis-skills",
+      "description": "Mis skills: estilo visual, convenciones web y documentación de proyecto"
+    }
+  ]
+}
