@@ -45,5 +45,5 @@
 ## Límites
 
 - Nadie explicó qué le gusta de cada imagen; las conclusiones salen del patrón común y del comentario general.
-- Pendiente de confirmar: papel de la monoespaciada (principal o solo etiquetas), esquinas redondeadas en contenedores, si el rojo/naranja es «su» acento o coincidencia, y qué le atrae del tramado de píxeles.
+- Confirmado después con él: la monoespaciada solo para datos y etiquetas; esquinas rectas siempre (el redondeo de 04–07 y 13 no es suyo); el acento puede ser cualquier color cálido, no solo rojo o naranja; del tramado le atraen la textura y el aire retro digital.
 - Casi todo es interfaz; en impreso solo hay 03, 12, 16 y 17.

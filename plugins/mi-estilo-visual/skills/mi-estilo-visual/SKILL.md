@@ -27,17 +27,18 @@ Frase de trabajo provisional: «Diseño con intención y tono industrial: tipogr
 **Tipografía**
 - **Tipografía protagonista**: letras grandes, composición con presencia, estructura intencionada, espacio.
 - **El dato como protagonista**: cifras, códigos y medidas a gran tamaño (una temperatura, un porcentaje, una puerta de embarque, un número de modelo).
-- **Grotescas técnicas y monoespaciadas** dan el tono industrial; grotescas gruesas o condensadas para titulares.
+- **Grotescas técnicas** para titulares y texto (gruesas o condensadas en titulares). La **monoespaciada** solo para datos, etiquetas y fichas, nunca como letra principal: es el detalle que da el tono industrial.
 - **Microtipografía técnica**: etiquetas pequeñas en mayúscula, índices volados, corchetes («[+] Añadir»), «+» como viñeta, rótulos laterales o en las esquinas con metadatos.
 - **Punto final** en palabras y frases sueltas de sus piezas personales: titulares, nombres de proyecto, etiquetas («Portfolio.», «Diseño web.»). En frases en varias líneas, punto solo al final.
 
 **Color**
-- **Un neutro claro, negro y un acento cálido escaso.** Neutros: marfil, crema, piedra, gris claro o salvia pálido. Acento: rojo o naranja, usado con cuentagotas (estado activo, alerta, precio, un único elemento). Marfil y negro siguen siendo el punto de partida mejor respaldado.
+- **Un neutro claro, negro y un acento cálido escaso.** Neutros: marfil, crema, piedra, gris claro o salvia pálido. Acento: cualquier color cálido (rojo, naranja, coral, ocre), usado con cuentagotas (estado activo, alerta, precio, un único elemento). Marfil y negro siguen siendo el punto de partida mejor respaldado.
 - Admite la versión oscura invertida (fondo casi negro, texto claro, mismo acento).
 - También acepta color intenso en campos controlados (rojo con crema y negro, ocre y azul en zonas separadas). Peor valorado: grises de contraste moderado, aspecto apagado y «sin color». Evaluar el **reparto** del color, no solo qué colores.
 
 **Estructura y composición**
-- **Retícula visible y ángulos rectos** en la estructura; **línea fina** como esqueleto: filetes, tablas, marcos, subrayados.
+- **Retícula visible y ángulos rectos siempre**, también en contenedores, tarjetas y botones: sin esquinas redondeadas aunque aparezcan en referencias que le gustan.
+- **Línea fina** como esqueleto: filetes, tablas, marcos, subrayados.
 - **Índices numerados** (01, 02, 03…) como navegación o como orden de contenidos.
 - **Densidad ordenada**: puede haber mucha información si va en tabla o retícula; nunca apelotonada.
 - Tarjetas o módulos repetidos solo si cada uno tiene contenido o visualización propia; tres cajas idénticas con texto resultan genéricas.
@@ -45,7 +46,7 @@ Frase de trabajo provisional: «Diseño con intención y tono industrial: tipogr
 
 **Ilustración, iconografía y textura**
 - Ilustración **de línea o geométrica**: pictogramas tipo instrumento (dial, manómetro, brújula), dibujo técnico o arquitectónico, geometría tipo Bauhaus. Nada figurativo infantil con trazo pictórico.
-- Textura contextual: **trama de semitono, tramado de píxeles, matriz de puntos, grano fotográfico o papel**. Sin añadirla a todo.
+- Textura contextual: **trama de semitono, tramado de píxeles, matriz de puntos, grano fotográfico o papel**. Sin añadirla a todo. Del tramado de píxeles y la matriz de puntos le atraen la textura en sí y el aire retro digital.
 
 **Imagen**
 - Escasa y con función: un producto aislado sobre fondo neutro, una foto directa con flash, una imagen tramada como pieza principal. Fotografía elegida con sentido y coherente entre sí; acepta foto tenue o analógica con atmósfera.
@@ -61,7 +62,7 @@ Frase de trabajo provisional: «Diseño con intención y tono industrial: tipogr
 | Archivo Black | Titulares, portadas, nombres de proyecto | Favorita explícita |
 | Manrope | Texto, menús; también titulares 800 | Aprobada, incluso como única familia |
 | Space Grotesk | Titulares gráficos con Manrope | Aprobada en contexto |
-| Monoespaciada técnica | Datos, etiquetas, fichas; a veces texto principal | Muy presente en sus referencias; familia concreta por elegir |
+| Monoespaciada técnica | Solo datos, etiquetas y fichas | Confirmada para ese papel; familia concreta por elegir |
 | Caveat 500 | Acento manuscrito puntual | Segunda elección en comparación |
 | Instrument Serif | Títulos breves editoriales | Rechazada; no presentar como aprobada |
 
