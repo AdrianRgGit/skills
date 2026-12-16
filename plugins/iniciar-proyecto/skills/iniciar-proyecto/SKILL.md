@@ -13,7 +13,8 @@ Guía al usuario por las fases del SDLC nativo de IA. Cada fase produce un artef
 - **Pregunta poco y en cerrado.** Solo lo que cambia el artefacto. Cada pregunta con opciones y una recomendada con su porqué. Varias a la vez, en tabla.
 - **Pide el dato, no lo inventes.** Textos, cifras, claims o respuestas de FAQ que no estén en una fuente se piden al usuario.
 - **Lee antes de escribir.** Fuentes, diseño y código de referencia se leen (o se inventarían con un agente de exploración) antes del spec, no después.
-- **Si el usuario ya tiene parte hecha** (repo, intent…), detecta en qué fase está y empieza ahí.
+- **Si el usuario ya tiene parte hecha** (repo, intent…), detecta en qué fase está y empieza ahí. El triaje de la fase 0 dice qué se aprovecha.
+- **Subagentes para leer y revisar, no para redactar.** Si hay varias fuentes (documentos, prototipo, código de referencia), un agente por fuente, en paralelo. El intent, el spec y el plan los redacta la conversación principal con el usuario.
 
 ## Reglas fijas (no se preguntan)
 
@@ -38,6 +39,13 @@ Pregunta (en una sola tabla):
 
 Haz:
 
+- **Triaje** de lo que ya existe, en una tabla que el usuario confirma: producto, requisitos, arquitectura, diseño (UI/UX) y plan de trabajo. Cada área queda como:
+  - **Hecha:** se enlaza y se comprueba; no se rehace.
+  - **Parcial:** se completa solo lo que falta.
+  - **Falta:** se trabaja en su fase.
+  - **No aplica:** se dice por qué y se omiten sus apartados.
+
+  El triaje no crea archivos: el resultado se recoge en el intent, el spec y el plan. Si ya hay prototipo o diseño, saca de él pantallas, flujos y componentes, y pregunta solo lo que no muestra (errores, permisos, datos).
 - Crear el repo con `main` y `dev` (un commit inicial en `main`, excepción consciente de arranque) y la carpeta `intent/`.
 - Recordar al usuario el paso manual: protección de `main` y `dev` en GitHub (sin ella la regla es solo consultiva).
 
@@ -57,7 +65,10 @@ Haz:
 ## Problema
 ## Resultado propuesto
 ## Criterio de éxito
+Medible: qué se mide y qué valor se espera.
 ## Usuarios y sistemas afectados
+## Funcionalidades principales
+Por prioridad (imprescindible / después). Historia de usuario solo si aclara el porqué.
 ## Restricciones
 ## Datos personales
 Qué datos se tratan y dónde acaban. Regla: el intent nunca contiene datos reales.
@@ -74,7 +85,10 @@ Qué datos se tratan y dónde acaban. Regla: el intent nunca contiene datos real
 4. **El stack se decide aquí**, como decisión explícita del usuario, no en el plan.
 5. Marca qué partes esperan diseño o datos: el plan no las construirá antes.
 6. Presenta las preocupaciones en tabla con propuesta recomendada; las respuestas pasan a decisiones D<n>.
-7. Commit en `feature/spec`, PR contra `dev`.
+7. Antes de la PR, un subagente sin contexto de la conversación revisa el spec contra el intent: huecos, contradicciones y requisitos no verificables. Corrige lo claro y pregunta lo que sea decisión del usuario.
+8. Commit en `feature/spec`, PR contra `dev`.
+
+Los apartados de la plantilla que no apliquen según el triaje se omiten.
 
 ```markdown
 # Spec: <título>
@@ -83,9 +97,13 @@ Qué datos se tratan y dónde acaban. Regla: el intent nunca contiene datos real
 - **Skills aplicadas:** <lista con versión si la hay>
 
 ## 1. Requisitos
-R1, R2… numerados y agrupados por bloque. Cada uno verificable.
+R1, R2… numerados y agrupados por bloque. Cada uno con su criterio de aceptación.
+Incluye los no funcionales que apliquen: rendimiento, seguridad, accesibilidad, disponibilidad.
 ## 2. Diseño
-Arquitectura, stack (decisión Dn), flujo de datos, estructura, adaptación a móvil.
+### 2.1 Arquitectura
+Stack (decisión Dn), frontend y backend, flujo de datos, estructura. Si aplican: API, autenticación y permisos, integraciones externas, infraestructura y hosting.
+### 2.2 Interfaz
+Enlace al diseño o prototipo si existe. Pantallas, flujos de usuario, componentes y sistema de diseño, estados (vacío, carga, error, éxito) y adaptación a móvil.
 ## 3. Restricciones del intent y cómo se cumplen
 | Restricción | Cómo se cumple (R) |
 ## 4. Áreas de preocupación
@@ -112,7 +130,8 @@ Qué se toma del código de referencia y qué se corrige al copiarlo.
 ## 3. Orden del trabajo: N PR desde `dev`
 ### PR 1 · `feature/andamiaje`: proyecto, memoria y hooks
 ### PR n · `feature/<tema>`: <qué> (R…)
-Cada PR: archivos, pruebas y verificación.
+Cada PR: archivos, dependencias (qué PR necesita antes), pruebas y verificación.
+Una PR está terminada cuando cumple los criterios de aceptación de sus requisitos, pasa `npm run check` y la documentación está al día.
 ### Pasos manuales (fuera de las PR)
 ## 4. Trazabilidad requisito → PR
 ## 5. Datos
@@ -149,15 +168,21 @@ Para cada PR del plan:
 
 1. Rama nueva desde `origin/dev` actualizado. Localiza el paso en `plan.md`.
 2. Si el diseño contradice el spec, pregunta con opciones antes de maquetar y registra la respuesta como D<n>.
-3. Ciclo de retroalimentación antes de dar nada por terminado:
+3. **En cada PR, solo pruebas rápidas:** `npm run check` (formato, lint, tipos y tests unitarios).
+   - Mientras se itera, solo la prueba afectada; `npm run check` una vez al terminar.
    - Lógica separada del framework (`src/lib/`) con tests unitarios; integraciones externas siempre simuladas.
-   - E2E (Playwright) con helpers comunes desde el principio para esperas e hidratación.
-   - Formularios: E2E sin JavaScript que compruebe que nada sale por la URL; `method` explícito.
-   - Capturas por ancho (320/390/768/1024/1440) dentro de la suite y comprobación de desbordamiento; axe para contraste, también en estados (hover, foco).
-   - Mientras se itera, solo la prueba afectada; batería completa **una vez** al final. No arrancar servidores ni `build` a mano salvo que se pida.
-   - **En cada PR solo `npm run check` (formato, lint, tipos y tests unitarios).** Las E2E, las capturas por ancho y la revisión de accesibilidad (axe) se hacen **una sola vez al final**, sobre la vista previa de Vercel, antes de publicar. Así no se pierde tiempo en pruebas pesadas en cada PR.
+   - Nada de E2E, capturas ni axe, y no arrancar servidores ni `build` a mano, salvo que el usuario lo pida.
 4. Revisión con subagentes en paralelo a la verificación: calidad del código y, si la PR toca datos personales o secretos, seguridad. Clasifica hallazgos en código / configuración / validación manual.
 5. Commit, push y PR contra `dev` con la salida de las pruebas. Da el enlace y espera la fusión del usuario.
+
+### Batería completa: una sola vez, antes de publicar
+
+Con todas las PR del plan fusionadas en `dev`, sobre la vista previa (Vercel o el hosting decidido) y antes de proponer el paso a `main`. Los fallos se corrigen juntos en una PR y se repite solo lo que falló. Si hay interfaz web:
+
+- E2E (Playwright) de los flujos principales, con helpers comunes para esperas e hidratación.
+- Formularios: E2E sin JavaScript que compruebe que nada sale por la URL; `method` explícito.
+- Capturas por ancho (320/390/768/1024/1440) y comprobación de desbordamiento.
+- axe para accesibilidad y contraste, también en estados (hover, foco).
 
 ## Fase 7 · Cierre y mantenimiento
 
