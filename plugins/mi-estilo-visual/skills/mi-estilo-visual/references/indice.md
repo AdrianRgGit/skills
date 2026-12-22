@@ -13,3 +13,4 @@ Material que respalda `SKILL.md`. Cada referencia lleva su comentario literal, l
 | Archivo | Qué es | Cuándo leerlo |
 |---|---|---|
 | `tanda-01.md` | 17 interfaces, fichas y un cartel con tono industrial y retro de raíz Bauhaus; análisis imagen a imagen | Al buscar ejemplos concretos del tono industrial, de interfaces o de fichas técnicas, o al revisar de dónde sale una preferencia |
+| `caso-portfolio-solidos.md` | Portfolio personal aprobado: portada, proyecto y bio con sólidos Bauhaus en matriz de puntos | Al diseñar una web o pieza personal suya, al usar matriz de puntos o al decidir cuánto acento poner |
