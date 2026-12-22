@@ -52,8 +52,14 @@ Frase de trabajo provisional: «Diseño con intención y tono industrial: tipogr
 - Escasa y con función: un producto aislado sobre fondo neutro, una foto directa con flash, una imagen tramada como pieza principal. Fotografía elegida con sentido y coherente entre sí; acepta foto tenue o analógica con atmósfera.
 - Imágenes gigantes fuera de la portada o pieza principal le resultan excesivas.
 
+**Texto mínimo**
+- Cada texto tiene que hacer un trabajo que nada más hace: titular, dato, etiqueta o acción. Si se tapa una frase y la pieza se sigue entendiendo, esa frase sobra y se quita.
+- Por qué: en las piezas generadas con IA se le acumulan frases de apoyo y el resultado se vuelve caótico; el tono industrial pide que hablen la tipografía, los datos y la estructura, no las explicaciones.
+- Sobran por defecto: subtítulos que repiten o glosan el titular, una descripción bajo cada título por inercia, textos de ayuda o instrucciones obvias («Lectura de ejemplo», «Desliza ↓»), varias capas en un mismo bloque (etiqueta + titular + descripción + enlace) y enlaces repetidos en cada tarjeta.
+- Un texto de apoyo solo entra si aporta información que no está en ninguna otra parte; entonces, una frase corta. Mejor un titular más preciso que un titular más una explicación.
+
 **Rechaza**
-- Acumulación de imágenes y texto, letra importante diminuta, contenido apelotonado, partes vecinas que parecen iguales, listados demasiado largos, ilustración figurativa infantil con trazo pictórico.
+- Acumulación de imágenes y texto, frases de relleno o de apoyo innecesarias, letra importante diminuta, contenido apelotonado, partes vecinas que parecen iguales, listados demasiado largos, ilustración figurativa infantil con trazo pictórico.
 
 ## Tipografía recomendada (opciones de trabajo, no fórmula)
 
