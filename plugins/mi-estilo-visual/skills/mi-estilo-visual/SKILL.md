@@ -89,6 +89,7 @@ Para piezas interactivas.
 - Iconos reales (Lucide) en lugar de caracteres para flechas, cierres y acciones, centrados y alineados con el texto.
 - Controles con aspecto de instrumento: diales con marcas de escala, deslizadores de línea con punto, interruptores, campos reducidos a una línea, botones como texto subrayado o entre corchetes.
 - Menús como índice numerado con filetes; el elemento activo, en el color de acento.
+- Los enlaces a páginas externas abren siempre en pestaña nueva (`target="_blank"`).
 - Helpers junto al cursor: discretos, estables, sin parpadeo.
 - Galerías de imagen única con anterior/siguiente al pulsar cada mitad son una solución que pidió en un caso; no es patrón universal.
 
